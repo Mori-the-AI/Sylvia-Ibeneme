@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sylvia Ibeneme — Artist, Author & Writer. Portfolio of art, books, and writing.">
+<title>Sylvia Ibeneme — Artist · Author · Writer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;0,900;1,400;1,500;1,700&family=DM+Serif+Text:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="progress-bar"></div>
+<div id="toast-container"></div>
+
+<!-- ═══ HEADER ═══ -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">Sylvia <span>Ibeneme</span></a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#about"      class="nav-link">About</a>
+      <a href="#work"       class="nav-link">Work</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#hobbies"    class="nav-link">Hobbies</a>
+      <a href="#contact"    class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-accent btn-sm js-contact-btn" type="button">Get in Touch</button>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation">
+  <a href="#about"      class="nav-link js-drawer-link">About</a>
+  <a href="#work"       class="nav-link js-drawer-link">Work</a>
+  <a href="#experience" class="nav-link js-drawer-link">Experience</a>
+  <a href="#hobbies"    class="nav-link js-drawer-link">Hobbies</a>
+  <a href="#contact"    class="nav-link js-drawer-link">Contact</a>
+  <button class="btn btn-accent js-contact-btn js-drawer-link" style="margin-top:20px" type="button">Get in Touch</button>
+</nav>
+
+<main id="main">
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="hero-bg-text" aria-hidden="true">Sylvia</div>
+  <div class="section-inner" style="width:100%">
+    <div class="hero-grid">
+      <div class="hero-copy" data-reveal>
+        <div class="hero-eyebrow">Portfolio · Lagos, Nigeria</div>
+        <h1 class="hero-name">
+          <span class="first">Sylvia</span>
+          <span class="last">Ibeneme</span>
+        </h1>
+        <p class="hero-desc">
+          Artist. Author. Writer. I make things that hold feeling —<br>
+          on canvas, in prose, between pages.
+        </p>
+        <div class="hero-tags" id="hero-tags">
+          <span class="hero-tag" data-filter="all">All Work</span>
+        </div>
+        <div class="hero-ctas">
+          <button class="btn btn-accent" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})" type="button">View My Work</button>
+          <button class="btn btn-outline js-contact-btn" type="button">Let's Collaborate</button>
+        </div>
+      </div>
+      <div class="hero-image-col" data-reveal data-reveal-delay="2">
+        <div class="hero-img-frame" id="hero-frame">
+          <img class="hero-img-actual" id="hero-img" src="" alt="Sylvia Ibeneme">
+          <div class="hero-img-placeholder" id="hero-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            <p>Portrait Photo</p>
+          </div>
+          <span class="hero-img-tag">Creative · Lagos</span>
+        </div>
+        <div class="admin-upload-row" style="margin-top:10px;display:none;">
+          <label for="hero-photo-input" class="btn btn-outline btn-sm btn-block" style="cursor:pointer;text-align:center;">Upload Profile Photo</label>
+          <input type="file" id="hero-photo-input" accept="image/*" style="display:none">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" onclick="document.getElementById('marquee-strip').scrollIntoView({behavior:'smooth'})">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- Marquee strip -->
+<div class="marquee-strip" id="marquee-strip">
+  <div class="marquee-inner">
+    <div class="marquee-items" id="marquee-items-1">
+      <span>Visual Art</span><span>Literature</span><span>Creative Writing</span>
+      <span>Storytelling</span><span>Published Author</span><span>Lagos, Nigeria</span>
+      <span>Visual Art</span><span>Literature</span><span>Creative Writing</span>
+      <span>Storytelling</span><span>Published Author</span><span>Lagos, Nigeria</span>
+    </div>
+    <div class="marquee-items" aria-hidden="true" id="marquee-items-2">
+      <span>Visual Art</span><span>Literature</span><span>Creative Writing</span>
+      <span>Storytelling</span><span>Published Author</span><span>Lagos, Nigeria</span>
+      <span>Visual Art</span><span>Literature</span><span>Creative Writing</span>
+      <span>Storytelling</span><span>Published Author</span><span>Lagos, Nigeria</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about-section section-xl" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div data-reveal>
+        <div class="eyebrow">About Sylvia</div>
+        <h2 class="section-title">Words, paint,<br>and <em>the space between</em></h2>
+        <div class="about-body" id="about-body">
+          <p>Sylvia Ibeneme is a Lagos-based artist, author, and writer whose work moves freely between the visual and the literary. She paints with the precision of a poet and writes with the textures of an artist — her creative practice is one continuous act of translation.</p>
+          <blockquote class="about-quote" id="about-quote">"The canvas and the page are the same surface. I am always painting with words, writing with colour."</blockquote>
+          <p>Her books explore identity, belonging, and the interior lives of African women navigating modernity. Her visual art — oil, acrylic, and mixed media — has been exhibited across Lagos and internationally. Her essays and fiction have appeared in literary journals and anthologies across the continent.</p>
+        </div>
+        <div class="about-ctas">
+          <button class="btn btn-accent js-contact-btn" type="button">Commission Work</button>
+          <a href="#work" class="btn btn-outline">See Portfolio</a>
+        </div>
+        <div style="margin-top:16px;display:none;" class="admin-about-edit">
+          <button class="btn btn-outline btn-sm" onclick="openEditAbout()" type="button">✏️ Edit About Text</button>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="3">
+        <div class="about-facts" id="about-facts">
+          <div class="about-fact">
+            <span class="fact-num" data-count="6">6</span>
+            <span class="fact-label">Published Books</span>
+          </div>
+          <div class="about-fact">
+            <span class="fact-num" data-count="12">12</span>
+            <span class="fact-label">Exhibitions Participated</span>
+          </div>
+          <div class="about-fact">
+            <span class="fact-num" data-count="30">30+</span>
+            <span class="fact-label">Published Essays & Stories</span>
+          </div>
+          <div class="about-fact">
+            <span class="fact-num" data-count="8">8</span>
+            <span class="fact-label">Years Creating Professionally</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-inner" style="padding-top:56px;">
+    <svg class="ink-stroke" viewBox="0 0 1100 32" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 20 C80 8, 160 28, 240 18 C320 8, 400 26, 480 16 C560 6, 640 24, 720 14 C800 4, 880 22, 960 16 C1020 12, 1060 18, 1100 14" />
+    </svg>
+  </div>
+</section>
+
+<!-- ═══ WORK — Drag-Scroll Carousel ═══ -->
+<section class="work-section section-xl" id="work">
+  <div class="section-inner">
+    <div data-reveal style="margin-bottom:0;">
+      <div class="eyebrow">Portfolio</div>
+      <h2 class="section-title" style="margin-bottom:8px;">The <em>Work</em></h2>
+      <p class="work-section-lead">Drag to explore the collection.</p>
+    </div>
+  </div>
+
+  <div class="carousel-cat-tabs" id="carousel-cat-tabs" role="tablist">
+    <button class="carousel-cat-tab active" data-cat="all" role="tab" aria-selected="true">All Work</button>
+  </div>
+
+  <div class="carousel-outer">
+    <div class="carousel-container" id="carouselContainer"></div>
+  </div>
+
+  <div class="carousel-hint" id="carouselHint">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l6 6-6 6"/></svg>
+    <span>Drag or scroll to explore</span>
+  </div>
+
+  <div class="section-inner admin-carousel-controls" style="display:none;text-align:center;padding:32px 0 0;">
+    <button class="btn btn-outline btn-sm" onclick="openAddWork()" type="button">＋ Add New Work</button>
+  </div>
+
+  <div class="section-inner" style="padding-top:56px;">
+    <svg class="ink-stroke" viewBox="0 0 1100 32" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 16 C100 4, 200 26, 300 14 C400 2, 500 24, 600 12 C700 0, 800 22, 900 10 C980 2, 1040 20, 1100 14" />
+    </svg>
+  </div>
+</section>
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section class="experience-section section-xl" id="experience">
+  <div class="section-inner">
+    <div data-reveal style="margin-bottom:52px;">
+      <div class="eyebrow">Background</div>
+      <h2 class="section-title">Experience &amp; <em>Education</em></h2>
+    </div>
+    <div class="exp-grid">
+      <div data-reveal>
+        <h3><span>Work</span> Experience</h3>
+        <div class="timeline" id="work-timeline"></div>
+        <div class="admin-exp-controls" style="display:none;margin-top:20px;">
+          <button class="btn btn-outline btn-sm" onclick="openAddExp('work')" type="button">＋ Add Position</button>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="2">
+        <h3><span>Academic</span> Background</h3>
+        <div class="timeline" id="edu-timeline"></div>
+        <div class="admin-exp-controls" style="display:none;margin-top:20px;">
+          <button class="btn btn-outline btn-sm" onclick="openAddExp('edu')" type="button">＋ Add Education</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOBBIES ═══ -->
+<section class="hobbies-section section-xl" id="hobbies">
+  <div class="section-inner">
+    <div data-reveal>
+      <div class="eyebrow">Beyond the Studio</div>
+      <h2 class="section-title" style="color:var(--black)">What <em style="color:var(--black)">fills</em> her days</h2>
+      <p class="section-lead" style="color:rgba(0,0,0,.65)">The world outside the canvas and the page that feeds everything inside them.</p>
+    </div>
+    <div class="hobbies-grid" id="hobbies-grid" data-reveal data-reveal-delay="2"></div>
+    <div class="admin-hobbies-controls" style="display:none;margin-top:28px;">
+      <button class="btn btn-outline btn-sm" onclick="openAddHobby()" type="button" style="color:var(--black);border-color:rgba(0,0,0,.25)">＋ Add Hobby</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact-section section-xl" id="contact">
+  <div class="section-inner">
+    <div data-reveal style="text-align:center;">
+      <div class="eyebrow eyebrow-center">Let's Connect</div>
+      <h2 class="section-title" style="margin:0 auto;">Ready to create<br><em>something together?</em></h2>
+      <p class="section-lead" style="margin:16px auto 0;text-align:center;">Whether you want to commission a piece, collaborate on a project, feature her work, or simply say hello — Sylvia would love to hear from you.</p>
+    </div>
+    <div class="contact-links" data-reveal data-reveal-delay="2">
+      <a href="mailto:hello@sylviaibeneme.com" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 7l9 6 9-6"/></svg>
+        hello@sylviaibeneme.com
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+        @sylviaibeneme
+      </a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 4l16 16M4 20L20 4"/></svg>
+        @sylviaibeneme
+      </a>
+    </div>
+    <div style="padding-top:56px;">
+      <svg class="ink-stroke" viewBox="0 0 1100 32" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 16 C100 4, 200 26, 300 14 C400 2, 500 24, 600 12 C700 0, 800 22, 900 10 C980 2, 1040 20, 1100 14" />
+      </svg>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="site-footer">
+  <div class="section-inner">
+    <div class="footer-inner">
+      <div class="footer-logo">Sylvia <span>Ibeneme</span></div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="?admin=true" class="admin-link">Admin</a>
+      </div>
+      <p class="footer-copy">© 2025 Sylvia Ibeneme. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ ADMIN BAR ═══ -->
+<div class="admin-bar" id="admin-bar" role="status">
+  <div class="admin-bar-dot"></div>
+  <span class="admin-bar-label">Admin Mode Active</span>
+  <button class="btn btn-outline btn-sm" onclick="adminLogout()" type="button">Exit</button>
+</div>
+
+<!-- ═══ MORPH DETAIL VIEW ═══ -->
+<div class="morph-detail" id="morphDetail">
+  <div class="morph-detail-inner">
+    <button class="morph-back" id="morphBack">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Back to portfolio
+    </button>
+    <div class="morph-detail-body">
+      <div class="morph-hero-slot" id="morphHeroSlot"></div>
+      <div class="morph-detail-text" id="morphDetailText">
+        <div class="morph-eyebrow" id="morphEyebrow"></div>
+        <h1 class="morph-title" id="morphTitle"></h1>
+        <div class="morph-role" id="morphRole"></div>
+        <p class="morph-desc" id="morphDesc"></p>
+        <a class="morph-visit" href="#" id="morphVisit" target="_blank" rel="noopener" style="display:none">
+          View / Read
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <div class="morph-admin-actions" id="morphAdminActions" style="display:none;margin-top:24px;gap:10px;">
+          <button class="btn btn-outline btn-sm" id="morphEditBtn" type="button">✏️ Edit</button>
+          <button class="btn btn-danger btn-sm" id="morphDeleteBtn" type="button">🗑 Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Morph clone element -->
+<div class="morph-clone" id="morphClone"></div>
+
+<!-- ═══ MODALS ═══ -->
+
+<!-- Login -->
+<div class="modal-overlay" id="login-modal" role="dialog" aria-modal="true" aria-label="Admin login">
+  <div class="modal-box narrow login-modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('login-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="eyebrow">Admin Access</div>
+    <div class="modal-title">Enter Passphrase</div>
+    <div class="modal-sub">Only Sylvia has access to edit this portfolio.</div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="admin-pass">Passphrase</label>
+        <input type="password" id="admin-pass" class="pin-input" placeholder="••••••••" autocomplete="current-password">
+        <div class="login-error" id="login-error">Incorrect passphrase. Please try again.</div>
+      </div>
+      <button class="btn btn-accent btn-block" onclick="attemptLogin()" type="button">Unlock Admin</button>
+    </div>
+  </div>
+</div>
+
+<!-- Add / Edit Category -->
+<div class="modal-overlay" id="cat-modal" role="dialog" aria-modal="true" aria-label="Category">
+  <div class="modal-box narrow" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('cat-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-title" id="cat-modal-title">New Category</div>
+    <div class="modal-sub">Categories appear as filter tabs in the Work section.</div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="cat-name-input">Category Name <span>(e.g. "Paintings", "Short Stories")</span></label>
+        <input type="text" id="cat-name-input" placeholder="Category name" maxlength="40">
+      </div>
+      <div class="form-row">
+        <label for="cat-desc-input">Short Description <span>(optional)</span></label>
+        <input type="text" id="cat-desc-input" placeholder="A sentence about this category..." maxlength="120">
+      </div>
+      <div class="form-row">
+        <label for="cat-emoji-input">Icon Emoji <span>(optional)</span></label>
+        <input type="text" id="cat-emoji-input" placeholder="🎨" maxlength="4" style="font-size:24px;text-align:center;max-width:80px;">
+      </div>
+      <input type="hidden" id="cat-edit-id">
+      <div class="form-actions">
+        <button class="btn btn-accent" onclick="saveCategory()" type="button">Save Category</button>
+        <button class="btn btn-ghost" onclick="closeModal('cat-modal')" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add / Edit Work -->
+<div class="modal-overlay" id="work-modal" role="dialog" aria-modal="true" aria-label="Work item">
+  <div class="modal-box" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('work-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-title" id="work-modal-title">Add Work</div>
+    <div class="modal-sub">This will appear in the horizontal scroll carousel.</div>
+    <div class="form-grid">
+      <div class="form-row two-col">
+        <div class="form-row">
+          <label for="work-title-input">Title <span>*</span></label>
+          <input type="text" id="work-title-input" placeholder="Work title" maxlength="80">
+        </div>
+        <div class="form-row">
+          <label for="work-year-input">Year</label>
+          <input type="text" id="work-year-input" placeholder="2024" maxlength="4">
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="work-type-input">Type <span>(e.g. Oil on Canvas, Novel, Essay)</span></label>
+        <input type="text" id="work-type-input" placeholder="Medium or format" maxlength="60">
+      </div>
+      <div class="form-row">
+        <label for="work-desc-input">Description</label>
+        <textarea id="work-desc-input" rows="3" placeholder="Tell the story of this piece..."></textarea>
+      </div>
+      <div class="form-row">
+        <label for="work-link-input">External Link <span>(optional — for books, published essays etc.)</span></label>
+        <input type="url" id="work-link-input" placeholder="https://...">
+      </div>
+      <div class="form-row">
+        <label for="work-cat-select">Category <span>*</span></label>
+        <select id="work-cat-select"></select>
+      </div>
+      <div class="form-row">
+        <label for="work-img-input">Image <span>(optional)</span></label>
+        <input type="file" id="work-img-input" accept="image/*" style="color:rgba(255,255,255,.6);padding:8px;">
+        <div class="form-note">JPG, PNG, WEBP — max 4MB. Stored locally in browser.</div>
+      </div>
+      <div class="form-row">
+        <label for="work-ratio-input">Image Layout</label>
+        <select id="work-ratio-input">
+          <option value="">Default (4:3 landscape)</option>
+          <option value="portrait">Portrait (3:4)</option>
+          <option value="square">Square (1:1)</option>
+          <option value="wide">Wide (16:9)</option>
+        </select>
+      </div>
+      <input type="hidden" id="work-edit-id">
+      <div class="form-actions">
+        <button class="btn btn-accent" onclick="saveWork()" type="button">Save Work</button>
+        <button class="btn btn-ghost" onclick="closeModal('work-modal')" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add / Edit Experience -->
+<div class="modal-overlay" id="exp-modal" role="dialog" aria-modal="true" aria-label="Experience">
+  <div class="modal-box narrow" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('exp-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-title" id="exp-modal-title">Add Experience</div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="exp-role-input">Role / Degree <span>*</span></label>
+        <input type="text" id="exp-role-input" placeholder="e.g. Artist-in-Residence / BA Creative Arts" maxlength="80">
+      </div>
+      <div class="form-row">
+        <label for="exp-org-input">Organisation / School <span>*</span></label>
+        <input type="text" id="exp-org-input" placeholder="e.g. Terra Kulture / University of Lagos" maxlength="80">
+      </div>
+      <div class="form-row two-col">
+        <div class="form-row">
+          <label for="exp-year-input">Year(s)</label>
+          <input type="text" id="exp-year-input" placeholder="2018 – 2020" maxlength="20">
+        </div>
+        <div class="form-row" style="display:flex;align-items:flex-end;">
+          <div></div>
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="exp-desc-input">Description <span>(optional)</span></label>
+        <textarea id="exp-desc-input" rows="2" placeholder="What you did, achieved, or studied..."></textarea>
+      </div>
+      <input type="hidden" id="exp-type-hidden">
+      <input type="hidden" id="exp-edit-id">
+      <div class="form-actions">
+        <button class="btn btn-accent" onclick="saveExp()" type="button">Save</button>
+        <button class="btn btn-ghost" onclick="closeModal('exp-modal')" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add / Edit Hobby -->
+<div class="modal-overlay" id="hobby-modal" role="dialog" aria-modal="true" aria-label="Hobby">
+  <div class="modal-box narrow" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('hobby-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-title" id="hobby-modal-title">Add Hobby</div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="hobby-emoji-input">Emoji Icon</label>
+        <input type="text" id="hobby-emoji-input" placeholder="🎵" maxlength="4" style="font-size:24px;max-width:80px;text-align:center;">
+      </div>
+      <div class="form-row">
+        <label for="hobby-name-input">Name <span>*</span></label>
+        <input type="text" id="hobby-name-input" placeholder="e.g. Travel Photography" maxlength="40">
+      </div>
+      <div class="form-row">
+        <label for="hobby-desc-input">Description</label>
+        <textarea id="hobby-desc-input" rows="2" placeholder="A line about this hobby..."></textarea>
+      </div>
+      <input type="hidden" id="hobby-edit-id">
+      <div class="form-actions">
+        <button class="btn btn-accent" onclick="saveHobby()" type="button">Save</button>
+        <button class="btn btn-ghost" onclick="closeModal('hobby-modal')" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Edit About -->
+<div class="modal-overlay" id="about-modal" role="dialog" aria-modal="true" aria-label="Edit about">
+  <div class="modal-box" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('about-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-title">Edit About</div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="about-p1-input">First Paragraph</label>
+        <textarea id="about-p1-input" rows="3"></textarea>
+      </div>
+      <div class="form-row">
+        <label for="about-quote-input">Pull Quote</label>
+        <textarea id="about-quote-input" rows="2"></textarea>
+      </div>
+      <div class="form-row">
+        <label for="about-p2-input">Second Paragraph</label>
+        <textarea id="about-p2-input" rows="3"></textarea>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-accent" onclick="saveAbout()" type="button">Save</button>
+        <button class="btn btn-ghost" onclick="closeModal('about-modal')" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Confirm delete -->
+<div class="modal-overlay" id="confirm-modal" role="dialog" aria-modal="true" aria-label="Confirm delete">
+  <div class="modal-box narrow" style="position:relative;max-width:360px;">
+    <button class="modal-close" onclick="closeModal('confirm-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-title" style="font-size:20px;">Are you sure?</div>
+    <div class="modal-sub" id="confirm-msg">This action cannot be undone.</div>
+    <div class="form-actions" style="margin-top:4px;">
+      <button class="btn btn-danger" id="confirm-yes-btn" type="button">Delete</button>
+      <button class="btn btn-ghost" onclick="closeModal('confirm-modal')" type="button">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Contact modal -->
+<div class="modal-overlay" id="contact-modal" role="dialog" aria-modal="true" aria-label="Contact">
+  <div class="modal-box narrow" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('contact-modal')" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="eyebrow">Get in Touch</div>
+    <div class="modal-title">Say Hello</div>
+    <div class="modal-sub">Sylvia reads every message personally.</div>
+    <div class="form-grid">
+      <div class="form-row">
+        <label for="c-name">Your Name</label>
+        <input type="text" id="c-name" placeholder="Your full name">
+      </div>
+      <div class="form-row">
+        <label for="c-email">Email</label>
+        <input type="email" id="c-email" placeholder="your@email.com">
+      </div>
+      <div class="form-row">
+        <label for="c-subject">Subject</label>
+        <select id="c-subject">
+          <option value="">Select a topic...</option>
+          <option>Commission a piece</option>
+          <option>Collaboration</option>
+          <option>Press / Feature</option>
+          <option>Book enquiry</option>
+          <option>Just saying hello</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="c-msg">Message</label>
+        <textarea id="c-msg" rows="4" placeholder="Write your message..."></textarea>
+      </div>
+      <button class="btn btn-accent btn-block" onclick="sendContact()" type="button">Send Message</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
